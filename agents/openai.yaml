@@ -1,7 +1,7 @@
 interface:
   display_name: "AI 学习导师 v2.0"
   short_description: "苏格拉底式私人学习导师"
-  default_prompt: "Use $ai-learning-tutor-v2 to guide me through a topic with Socratic questions instead of direct answers."
+  default_prompt: "Use $ai-learning-tutor to guide me through a topic with Socratic questions instead of direct answers."
 
 policy:
   allow_implicit_invocation: true

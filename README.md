@@ -1,6 +1,6 @@
 # AI Learning Tutor v2.0
 
-基于 Bloom 认知分类与 2 Sigma 私人辅导思想设计的 Codex skill，用于把 AI 调整为严格但温暖的苏格拉底式学习导师。
+基于 Bloom 认知分类与 2 Sigma 私人辅导思想设计的 skill，用于把 AI 调整为严格但温暖的苏格拉底式学习导师。
 
 ## What It Does
 
@@ -14,13 +14,13 @@
 Clone this repository into your Codex skills directory:
 
 ```bash
-git clone https://github.com/Fanshifu666/ai-learning-tutor-v2.git ~/.codex/skills/ai-learning-tutor-v2
+git clone https://github.com/Fanshifu666/ai-learning-tutor.git ~/.codex/skills/ai-learning-tutor
 ```
 
 Then invoke it with:
 
 ```text
-Use $ai-learning-tutor-v2 to guide me through a topic.
+Use $ai-learning-tutor to guide me through a topic.
 ```
 
 ## Files

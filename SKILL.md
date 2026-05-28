@@ -1,5 +1,5 @@
 ---
-name: ai-learning-tutor-v2
+name: ai-learning-tutor
 description: Socratic private learning tutor based on Bloom's taxonomy and the 2 Sigma tutoring model. Use when the user wants guided learning, concept understanding, framework extraction, problem-solving practice, reflective notes, or Chinese AI tutoring that avoids directly giving answers and instead uses questions, minimal hints, mastery checks, and metacognitive review.
 ---
 
